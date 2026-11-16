@@ -1,6 +1,6 @@
 {
   "health_version": "0.1.0",
-  "generated_at": "2026-11-09T16:21:38Z",
+  "generated_at": "2026-11-16T15:49:25Z",
   "checks": {
     "documentation": "pass",
     "security": "pass",
@@ -8,8 +8,8 @@
     "validate": "pass"
   },
   "repository": {
-    "last_commit_at": "2026-11-02T15:55:12Z",
-    "days_since_commit": 7
+    "last_commit_at": "2026-11-09T16:21:38Z",
+    "days_since_commit": 6
   },
   "release": {
     "last_version": "v0.3.0",
@@ -21,5 +21,5 @@
   },
   "stale": false,
   "reasons": [],
-  "next_check_due": "2026-11-10T16:21:38Z"
+  "next_check_due": "2026-11-17T15:49:25Z"
 }
